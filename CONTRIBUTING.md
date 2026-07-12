@@ -34,6 +34,14 @@ Contribuições de todo tipo são bem-vindas: correção de erros, novos conteú
 - Se a mudança for grande ou estrutural, abra uma issue antes pra alinhar com os mantenedores
 - Sempre revise a ortografia e formatação Markdown antes de enviar
 
+### Quer criar um novo 4noobs?
+
+Disponibilizamos um repositório-modelo pra facilitar a criação de um novo 4noobs, já com estrutura de README, licença, guia de contribuição e roadmap prontos:
+
+- [4noobs-template](https://github.com/ewbenigno/4noobs-template)
+
+Basta clicar em "Use this template" ao criar seu repositório. O uso é opcional, quem já mantém um 4noobs pode adotar total ou parcialmente essa estrutura, sem obrigatoriedade.
+
 ## Dúvidas?
 
 Abra uma issue usando o template de sugestão, ou entre em contato com os mantenedores listados no README.
